@@ -1,0 +1,177 @@
+{
+  "info": {
+    "_postman_id": "06131a44-2e57-4b8c-9d16-8b9fa79bbea7",
+    "name": "U1_T2_HTTP_Jimenez_Oscar",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60214906",
+    "_collection_link": "https://go.postman.co/collection/60214906-06131a44-2e57-4b8c-9d16-8b9fa79bbea7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/api/horarios",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"asignatura\": \"Desarrollo Movil\",\r\n  \"docente\": \"Ing. Andres Cevallos\",\r\n  \"diaSemana\": \"JUEVES\",\r\n  \"horaInicio\": \"14:00\",\r\n  \"horaFin\": \"16:00\",\r\n  \"aula\": \"LAB-301\",\r\n  \"cupoMaximo\": 30,\r\n  \"activo\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/horarios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "horarios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/horarios/11",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"asignatura\": \"Desarrollo Movil Avanzado\",\r\n  \"docente\": \"Ing. Andres Cevallos\",\r\n  \"diaSemana\": \"VIERNES\",\r\n  \"horaInicio\": \"15:00\",\r\n  \"horaFin\": \"17:00\",\r\n  \"aula\": \"LAB-302\",\r\n  \"cupoMaximo\": 25,\r\n  \"activo\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/horarios/11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "horarios",
+            "11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/horarios/11",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"aula\": \"AULA-105\",\r\n  \"activo\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/horarios/11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "horarios",
+            "11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/horarios/activos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/horarios/activos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "horarios",
+            "activos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/horarios/12",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/horarios/12",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "horarios",
+            "12"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/sucursales/999",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/sucursales/999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "sucursales",
+            "999"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "secretKey",
+      "value": ""
+    },
+    {
+      "key": "productoId",
+      "value": ""
+    }
+  ]
+}
